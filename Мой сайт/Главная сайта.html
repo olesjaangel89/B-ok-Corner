@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Corner</title>
+    <link rel="stylesheet" href="./style-главная.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            
+            <button class="burger" id="burgerBtn" aria-label="Меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="./Войти.html">Войти</a></li>
+                <li><a href="./О нас.html">О нас</a></li>
+                <li><a href="./Отзывы.html">Отзывы</a></li>
+                <li class="mobile-cart-item">
+                <button class="cart-trigger" id="cartTriggerMobile" aria-label="Корзина">
+                    Корзина <span class="cart-count" id="cartCountMobile">0</span>
+                </button>
+                </li>
+            </ul>
+            
+            <div class="nav-right desktop-nav">
+                <a href="./Войти.html">Войти</a>
+                <a href="./О нас.html">О нас</a>
+                <div class = "pictlog"><img src = "img/Логотип2.png" width = "70px" height="50px"></div>
+                <a href="./Отзывы.html">Отзывы</a>
+                <button class="cart-trigger" id="cartTrigger" aria-label="Корзина">
+                    Корзина <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="main">
+        <div class="main-container">
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide active">
+                        <img src="./img/Слайд1.png" alt="Новинка 1">
+                    </div>
+                    <div class="slide">
+                        <img src="./img/nov2.png" alt="Новинка 2">
+                    </div>
+                    <div class="slide">
+                        <img src="./img/nov3.png" alt="Новинка 3">
+                    </div>
+                </div>
+                <button class="slider-btn prev" onclick="changeSlide(-1)" 
+                aria-label="Предыдущий слайд">‹</button>
+                <button class="slider-btn next" onclick="changeSlide(1)" 
+                aria-label="Следующий слайд">›</button>
+            </div>
+
+            <div class="hero-text">
+                <p class="hero-title">Book<br>Corner</p>
+                <p class="hero-tagline">Читай, вдохновляйся, люби</p>
+                <a href="./Каталог.html" class="btn-catalog">Открыть каталог</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="books-section">
+        <div class="books-container">
+            <h2 class="section-title">Популярные товары</h2>
+            <div class="books-grid">
+                <div class="book-card">
+                    <img src="./img/Tovar1.png" alt="Белые ночи" class="book-cover">
+                    <h3 class="book-title">Белые ночи</h3>
+                    <p class="book-author">Ф.М.Достоевский</p>
+                    <div class="card-desc">Твердый переплет, 128 стр.</div>
+                    <div class="price">
+                        <button class="btn btn-printed" data-id="1" data-title="Белые ночи" data-price="349" data-version="printed">Печатная версия 349 ₽</button>
+                        <button class="btn btn-electronic" data-id="1" data-title="Белые ночи" data-price="149" data-version="electronic">Электронная версия 149 ₽</button>
+                    </div>
+                    <div class="book-links">
+                        <a href="./Страница с книгой.html">Подробнее...</a>
+                        <a href="./Каталог.html">Смотреть больше</a>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <img src="./img/Tovar2.png" alt="Десять негритят" class="book-cover">
+                    <h3 class="book-title">Десять негритят</h3>
+                    <p class="book-author">Агата Кристи</p>
+                    <div class="card-desc">Мягкий переплет, 256 стр.</div>
+                    <div class="price">
+                        <button class="btn btn-printed" data-id="2" data-title="Десять негритят" data-price="399" data-version="printed">Печатная версия 399 ₽</button>
+                        <button class="btn btn-electronic" data-id="2" data-title="Десять негритят" data-price="199" data-version="electronic">Электронная версия 199 ₽</button>
+                    </div>
+                    <div class="book-links">
+                        <a href="./Страница с книгой 2.html">Подробнее...</a>
+                        <a href="./Каталог.html">Смотреть больше</a>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <img src="./img/Tovar3.png" alt="1984" class="book-cover">
+                    <h3 class="book-title">1984</h3>
+                    <p class="book-author">Джордж Оруэлл</p>
+                    <div class="card-desc">Коллекц. издание, 320 стр.</div>
+                    <div class="price">
+                        <button class="btn btn-printed" data-id="3" data-title="1984" data-price="369" data-version="printed">Печатная версия 369 ₽</button>
+                        <button class="btn btn-electronic" data-id="3" data-title="1984" data-price="179" data-version="electronic">Электронная версия 179 ₽</button>
+                    </div>
+                    <div class="book-links">
+                        <a href="./Страница с книгой 3.html">Подробнее...</a>
+                        <a href="./Каталог.html">Смотреть больше</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <div class="promo-text">
+                    <h2 class="promo-heading">Подпишитесь на рассылку</h2>
+                    <p class="promo-description">Получайте новости о новинках, эксклюзивные 
+                        скидки и рекомендации книг прямо на почту</p>
+                    <div class="promo-offer">
+                        <span class="discount-badge">Скидка 10%</span>
+                        <span class="offer-text">на первый заказ за подписку!</span>
+                    </div>
+                </div>
+                <form class="subscribe-form" id="subscribeForm" action="https://formspree.io/f/mjglpejy" method="POST">
+                    <div class="form-group">
+                        <label for="email" class="visually-hidden">Ваш email</label>
+                        <input type="email" id="email" name="email" placeholder="Введите ваш email" required>
+                        <button type="submit" class="subscribe-btn">Подписаться</button>
+                    </div>
+                    <div id="formMessage" class="form-message" role="alert" aria-live="polite"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <p><span class = "current-year"></span> Book Corner. Учебный проект. Дмитриенко.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-modal" id="cartModal" aria-hidden="true">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Ваша корзина</h2>
+                <button class="close-cart" id="cartCloseBtn">✕</button>
+            </div>
+            <div class="cart-items" id="cartItemsList">
+                <p class="cart-empty">Корзина пуста</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">Итого: <span id="cartTotal">0</span> ₽</div>
+                <button class="checkout-btn" id="checkoutBtn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+    <script src = "./Java-главная.js"></script>
+</body>
+</html>

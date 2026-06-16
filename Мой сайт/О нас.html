@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас</title>
+    <link rel = "stylesheet" href = "./style-о нас.css">
+</head>
+<body>
+    <header>
+        <nav>
+        <div class="nav-container">
+            <img src = "img/Логотип2.png" alt = "Логотип" width = "60px" height="40px">
+            <div class = "logo">Book Corner</div>
+            <button class="burger" id="burgerBtn" aria-label="Меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="./Главная сайта.html">Главная</a></li>
+                <li><a href="./Войти.html">Войти</a></li>
+                <li><a href="./Отзывы.html">Отзывы</a></li>
+            </ul>
+            
+            <div class="nav-right desktop-nav">
+                <a href="./Главная сайта.html">Главная</a>
+                <a href="./Войти.html">Войти</a>
+                <a href="./Отзывы.html">Отзывы</a>
+            </div>
+        </div>
+    </nav>
+    </header>
+
+    <section class = "main">
+        <h1 class = "osnova">О сайте «Book Corner»</h1>
+        <section class = "info">
+        <p>Добро пожаловать в мир литературы!</p>
+        <p>«Book Corner» — это современный онлайн-магазин книг, созданный для тех, 
+            кто ценит силу слова, красоту печатного издания и удобство цифровых 
+            технологий. Мы объединяем традиции книжной культуры с инновациями 
+            современного сервиса.</p>
+        </section>
+
+        <h1 class = "pred">Что мы предлагаем</h1>
+        <article class = "predl">
+        <div class = "assor">
+        <h2>Огромный ассортимент</h2>
+        <ul>
+        <li><h4>Художественная литература:</h4> Классика, современная проза, детективы, фэнтези, романтика</li>
+        <li><h4>Нон-фикшн:</h4> Психология, бизнес, саморазвитие, наука, история</li>
+        <li><h4>Детские книги:</h4> Сказки, энциклопедии, развивающие издания, комиксы</li>
+        <li><h4>Учебная литература:</h4> Школьные пособия, языковые курсы, профессиональные издания</li>
+        <li><h4>Подарочные издания:</h4> Коллекционные серии, книги в кожаном переплёте, иллюстрированные альбомы</li>
+        </ul>
+        </div>
+        <div class = "serv">
+        <h2>Удобный сервис</h2>
+        <ul>
+        <li>Фильтрация по жанрам и авторам — находите нужное за секунды</li>
+        <li>Карточки товаров с подробным описанием, характеристиками и отзывами</li>
+        <li>Ознакомительные фрагменты — скачайте первые главы перед покупкой</li>
+        <li>Корзина и избранное — сохраняйте понравившиеся книги для будущего заказа</li>
+        <li>Быстрое оформление — минимум шагов, максимум удобства</li>
+        </ul>
+        </div>
+        <div class = "dost">
+        <h2>Доступность</h2>
+        <ul>
+        <li>Адаптивный дизайн — сайт отлично выглядит на компьютере, планшете и смартфоне</li>
+        <li>Интуитивная навигация — разбирается даже новичок</li>
+        <li>Быстрая загрузка — оптимизированный код и сжатые изображения</li>
+        </ul>
+        </div>
+        </article>
+
+        <h1>Контакты</h1>
+
+        <div class="contacts-wrapper">
+            <section class="contact-info">
+                <h2>Свяжитесь с нами</h2>
+                <ul>
+                    <li>
+                        <p class = "name"><strong>Адрес</strong></p>
+                        г. Санкт-Петербург, пр-кт Энгельса 23<br>
+                        (м. Пионерская/Удельная, 25 мин. пешком)
+                    </li>
+                    <li>
+                        <strong>Телефон</strong>
+                        <a href="tel:+79212571713" style="color: #2C1810;
+                        text-decoration: none;">+7 (921) 257-17-13</a>
+                    </li>
+                    <li>
+                        <strong>Email</strong>
+                        <a href="mailto:veyn.aleks@inbox.ru" style="color: #2C1810;
+                        text-decoration: none;">veyn.aleks@inbox.ru</a>
+                    </li>
+                    <li>
+                        <strong>Часы работы</strong>
+                        Пн–Сб: 09:00 – 18:00<br>
+                        Вс: Выходной
+                    </li>
+                </ul>
+            </section>
+
+            <section class="contact-form">
+    <h2>Написать нам</h2>
+    <form id="feedbackForm" action="https://formspree.io/f/mjglpejy" method="POST">
+        <div class="form-group">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" placeholder="Иван" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="email@mail.ru" required>
+        </div>
+        <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="5" placeholder="Ваш вопрос или предложение..." required></textarea>
+        </div>
+        <!-- Блок для вывода сообщений -->
+        <div id="formMessage" class="form-message" role="alert" aria-live="polite"></div>
+        <button type="submit" class="submit-btn">Отправить</button>
+    </form>
+</section>
+        </div>
+
+        <section class="map-section">
+            <h2>Схема проезда</h2>
+            <iframe src="https://yandex.ru/map-widget/v1/?ll=30.329334%2C60.003565&z=16&pt=30.329334,60.003565,pm2rdm" 
+                    title="Карта проезда" 
+                    allowfullscreen>
+            </iframe>
+        </section>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Book Corner. Все права защищены.</p>
+    </footer>
+    <script src = "./Java.js"></script>
+    <script src = "./Java-о нас.js"></script>
+</body>
+</html>

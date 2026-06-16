@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Десять негритят — Book Corner</title>
+    <link rel="stylesheet" href="./style-стр книга.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <img src = "img/Логотип2.png" alt = "Логотип" width = "60px" height="40px">
+            <a href="./Главная сайта.html" class="logo">Book Corner</a>
+            
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="search-item">
+                    <input type="text" class="mobile-search" placeholder="Поиск...">
+                </li>
+                <li><a href="./Каталог.html">Каталог</a></li>
+                <li><a href="./О нас.html">О нас</a></li>
+                <li class="cart-wrapper">
+                    <button class="cart-trigger" id="cartTriggerMobile">
+                        <div class="rrr">Корзина <span class="cart-count2" id="cartCountMobile">0</span></div>
+                    </button>
+                </li>
+            </ul>
+
+            <div class="desktop-nav">
+                <div class="search"><input type="text" placeholder="Поиск..."></div>
+                <a href="./Каталог.html">Каталог</a>
+                <a href="./О нас.html">О нас</a>
+                <button class="cart-trigger" id="cartTrigger">
+                    Корзина <span class="cart-count">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        
+        <div class="product-block">
+            <div class="product-details">
+                <h1>Десять негритят</h1>
+                <div class="product-author">Агата Кристи</div>
+                <div class="product-genre">Художественная литература • Детектив • Триллер</div>
+                <p class="product-short-desc">
+                    Десять незнакомцев по неизвестным причинам приглашены на уединённый островок. Один за другим гости начинают погибать при загадочных обстоятельствах, а число жертв повторяет строчки детской считалочки.
+                </p>
+                
+                <div class="product-actions">
+                    <button class="btn btn-printed" data-id="2" data-title="Десять негритят" data-price="399" data-version="printed">
+                        Печатная версия — 399 ₽
+                    </button>
+                    <button class="btn btn-electronic" data-id="2" data-title="Десять негритят" data-price="199" data-version="electronic">
+                        Электронная версия — 199 ₽
+                    </button>
+                </div>
+            </div>
+            
+            <div class="product-image">
+                <div class="slide active"><img src="./img/Tovar2.png" alt="Обложка"></div>
+            </div>
+        </div>
+
+        <div class="tabs-section">
+            <div class="tab-nav">
+                <button class="tab-btn active" data-tab="desc">Описание</button>
+                <button class="tab-btn" data-tab="specs">Характеристики</button>
+                <button class="tab-btn" data-tab="reviews">Отзывы</button>
+            </div>
+
+            <div id="desc" class="tab-panel active">
+                <h3>О книге</h3>
+                <p>
+                    «Десять негритят» — самое продаваемое произведение Агаты Кристи и один из самых известных детективов в истории литературы. Десять незнакомцев, не связанных между собой, получают приглашение на роскошную виллу на острове Солдатском.
+                </p>
+                <p>
+                    Хозяева отсутствуют, гостей встречают лишь слуги. За ужином в гостиной звучит граммофонная запись, в которой каждый присутствующий обвиняется в убийстве. Вскоре начинается череда смертей, точно повторяющих строчки старинной считалочки про десяти негритят. Кто следующий? И кто тот таинственный убийца, который находится среди них?
+                </p>
+                <p>
+                    Гениальная головоломка, которую невозможно разгадать до самой последней страницы. Классический «детектив в замкнутом пространстве», ставший эталоном жанра.
+                </p>
+            </div>
+
+            <div id="specs" class="tab-panel">
+                <table class="specs-table">
+                    <tr><th>ISBN</th><td>978-5-04-060509-5</td></tr>
+                    <tr><th>Издательство</th><td>Эксмо</td></tr>
+                    <tr><th>Год издания</th><td>2025</td></tr>
+                    <tr><th>Количество страниц</th><td>256</td></tr>
+                    <tr><th>Тип обложки</th><td>Твердый переплет, суперобложка</td></tr>
+                    <tr><th>Формат</th><td>130 × 200 мм</td></tr>
+                </table>
+            </div>
+
+            <div id="reviews" class="tab-panel">
+                <div class="review-card">
+                    <div class="review-header"><span class="review-author">Олег В.</span><span class="review-date">14.05.2026</span></div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">Шедевр Агаты Кристи! Читал на одном дыхании, оторваться невозможно. Концовка просто убийственная — такого поворота я не ожидал. Издание отличное.</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header"><span class="review-author">Елена П.</span><span class="review-date">10.05.2026</span></div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">Перечитываю уже третий раз. Атмосфера нагнетается с каждой главой. Рекомендую всем любителям классического детектива.</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="review-author">Игорь С.</span>
+                        <span class="review-date">02 мая 2026</span>
+                    </div>
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">Отличная книга. Перевод хороший, текст не сокращен. Единственное — жаль, что нет иллюстраций внутри, но это уже придирки. 5 баллов за сюжет!</p>
+                </div>
+            </div>
+        </div>
+    <section class="similar-books">
+        <h2 class="section-title">Похожие книги</h2>
+        <div class="similar-grid">
+
+            <article class="similar-card">
+                <img src="./img/Tovar1.png" alt="Белые ночи" class="similar-img">
+                <h3 class="similar-title">Белые ночи</h3>
+                <div class="card-author">Ф.М. Достоевский</div>
+                <div class="card-desc">Твердый переплет, 128 стр.</div>
+                <div class="similar-actions">
+                    <button class="btn btn-printed" data-id="1" data-title="Белые ночи" data-price="349" data-version="printed">Печатная версия — 349 ₽</button>
+                    <button class="btn btn-electronic" data-id="1" data-title="Белые ночи" data-price="149" data-version="electronic">Электронная версия — 149 ₽</button>
+                </div>
+                <a href="./Страница с книгой.html" class="similar-link">Подробнее...</a>
+            </article>
+
+            <article class="similar-card">
+                <img src="./img/Tovar3.png" alt="1984" class="similar-img">
+                <h3 class="similar-title">1984</h3>
+                <div class="card-author">Джордж Оруэлл</div>
+                <div class="card-desc">Коллекц. издание, 320 стр.</div>
+                <div class="similar-actions">
+                    <button class="btn btn-printed" data-id="3" data-title="1984" data-price="369" data-version="printed">Печатная версия — 369 ₽</button>
+                    <button class="btn btn-electronic" data-id="3" data-title="1984" data-price="179" data-version="electronic">Электронная версия — 179 ₽</button>
+                </div>
+                <a href="./Страница с книгой 3.html" class="similar-link">Подробнее...</a>
+            </article>
+
+            <article class="similar-card">
+                <img src="./img/Tovar6.png" alt="Маленький принц" class="similar-img">
+                <h3 class="similar-title">Маленький принц</h3>
+                <div class="card-author">А. де Сент-Экзюпери</div>
+                <div class="card-desc">С иллюстрациями, 96 стр.</div>
+                <div class="similar-actions">
+                    <button class="btn btn-printed" data-id="4" data-title="Маленький принц" data-price="550" data-version="printed">Печатная версия — 550 ₽</button>
+                    <button class="btn btn-electronic" data-id="4" data-title="Маленький принц" data-price="290" data-version="electronic">Электронная версия — 290 ₽</button>
+                </div>
+                <a href="#" class="similar-link">Подробнее...</a>
+            </article>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Book Corner. Все права защищены.</p>
+    </footer>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-overlay" id="cartOverlay"></div>
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Корзина</h2>
+                <button class="cart-close" id="closeCartBtn">✕</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="cart-empty">Корзина пуста</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">Итого: <span id="cartTotal">0</span> ₽</div>
+                <button class="checkout-btn" id="checkoutBtn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./Java-стр книга.js"></script>
+</body>
+</html>

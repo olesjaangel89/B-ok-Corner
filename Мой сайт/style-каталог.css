@@ -1,0 +1,683 @@
+@font-face {
+    font-family: "A";
+    src: url(./fonts/gabriola.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.6;
+    color: black;
+    background-color: rgb(253, 211, 208);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-family: Arial;
+}
+
+header {
+    font-family: Arial;
+    background: rgb(253, 211, 208);
+    padding: 12px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    border-bottom: 2px solid black;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    gap: 10px;
+    flex-wrap: nowrap;
+    width: 100%;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+    gap: 15px;
+}
+
+.logo {
+    font-family: 'A';
+    font-size: 26px;
+    font-weight: bold;
+    color: black;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.desktop-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    flex-wrap: nowrap;
+    flex: 1;
+}
+
+.desktop-nav a {
+    color: black;
+    font-size: 18px;
+    transition: font-weight 0.2s;
+}
+
+.desktop-nav a:hover {
+    font-weight: bold;
+}
+
+.desktop-nav .search input {
+    width: 230px;
+    padding: 8px 12px;
+    border: 2px solid black;
+    border-radius: 20px;
+    font-size: 14px;
+    background: white;
+}
+
+
+.cart-trigger {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: black;
+    font-size: 18px;
+    position: relative;
+    transition: font-weight 0.2s;
+}
+
+.cart-trigger:hover {
+    font-weight: bold;
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 11px;
+    font-weight: bold;
+    min-width: 18px;
+    text-align: center;
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 1000;
+}
+
+.burger span {
+    width: 25px;
+    height: 3px;
+    background: black;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.burger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.burger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+.nav-menu {
+    display: none;
+}
+
+.page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 20px 40px;
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 30px;
+    flex: 1;
+}
+
+h1 {
+    color: black;
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+aside {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 20px;
+    border: 3px solid black;
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+aside h3 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: black;
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+}
+
+aside ul {
+    margin-bottom: 0;
+}
+
+aside li {
+    margin-bottom: 10px;
+}
+
+aside a {
+    color: black;
+    display: block;
+    padding: 12px 15px;
+    border-radius: 12px;
+    transition: all 0.2s;
+    border: 2px solid transparent;
+    font-size: 16px;
+}
+
+aside a:hover,
+aside a.active {
+    background-color: black;
+    color: white;
+    border-color: black;
+    font-weight: bold;
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    background: white;
+    border: 3px solid black;
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+.product-card.hidden {
+    display: none;
+}
+
+.card-img {
+    width: 100%;
+    height: 320px;
+    background: white;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    object-fit: cover;
+    border: 2px solid black;
+}
+
+.card-title {
+    color: black;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.card-author {
+    color: grey;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.card-desc {
+    font-size: 14px;
+    color: grey;
+    margin-bottom: 15px;
+    background: rgba(253, 211, 208, 0.732);
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.card-price {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: auto;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.product-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.btn-electronic {
+    width: 100%;
+    padding: 12px;
+    background: rgb(209, 133, 129);
+    color: black;
+    border: 2px solid black;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 15px;
+    transition: background 0.2s;
+}
+
+.btn-printed {
+    width: 100%;
+    padding: 12px;
+    background: rgb(209, 133, 129);
+    color: black;
+    border: 2px solid black;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 15px;
+    transition: background 0.2s;
+}
+
+.btn-printed:hover {
+    background: rgba(209, 133, 129, 0.727);
+}
+.btn-electronic:hover {
+    background: rgba(209, 133, 129, 0.727);
+}
+
+.book-links {
+    display: flex;
+    justify-content: center;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.book-links a {
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.book-links a:hover {
+    color: #473731;
+}
+
+.cart-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 2000;
+    justify-content: flex-end;
+}
+
+.cart-modal.open {
+    display: flex;
+}
+
+.cart-content {
+    width: 400px;
+    max-width: 90vw;
+    background: rgb(253, 211, 208);
+    height: 100%;
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    border-left: 3px solid black;
+    box-shadow: -5px 0 25px rgba(0, 0, 0, 0.2);
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid black;
+}
+
+.cart-header h2 {
+    font-size: 26px;
+    color: black;
+}
+
+.close-cart {
+    font-size: 32px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: black;
+    transition: color 0.2s;
+}
+
+.close-cart:hover {
+    color: #473731;
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.cart-item-info h4 {
+    font-size: 15px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 4px;
+}
+
+.cart-item-info p {
+    font-size: 13px;
+    color: #444;
+}
+
+.cart-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cart-controls button {
+    width: 28px;
+    height: 28px;
+    border: 1px solid black;
+    background: white;
+    cursor: pointer;
+    border-radius: 50%;
+    font-size: 16px;
+    transition: all 0.2s;
+}
+
+.cart-controls button:hover {
+    background: #473731;
+    color: white;
+    border-color: #473731;
+}
+
+.cart-total {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: right;
+    margin: 20px 0;
+    color: black;
+    border-top: 2px solid black;
+    padding-top: 15px;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 14px;
+    background: rgb(209, 133, 129);
+    color: white;
+    border: 2px solid black;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.checkout-btn:hover {
+    background: rgba(209, 133, 129, 0.7);
+}
+
+footer {
+    background: rgb(253, 211, 208);
+    border-top: 2px solid black;
+    color: black;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: auto;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    color: black;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    nav {
+        padding: 0 15px;
+    }
+    .desktop-nav {
+        gap: 15px;
+    }
+    .desktop-nav .search input {
+        width: 160px;
+    }
+    .page-container {
+        padding: 90px 15px 30px;
+        gap: 25px;
+    }
+    .catalog-grid {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 25px;
+    }
+    .card-img {
+        height: 290px;
+    }
+    .card-title {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    .burger {
+        display: flex;
+        order: 2;
+    }
+    .logo {
+        order: 1;
+    }
+    .desktop-nav {
+        display: none;
+    }
+    .nav-menu {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 70px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+        background: #C44536;
+        padding: 0;
+        transition: max-height 0.3s ease;
+        z-index: 998;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        gap: 0;
+    }
+    .nav-menu.active {
+        max-height: 450px;
+        padding: 15px 0;
+    }
+    .nav-menu li {
+        width: 100%;
+        text-align: center;
+    }
+    .nav-menu a {
+        display: block;
+        padding: 14px 20px;
+        color: black;
+        font-size: 1.2rem;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+    }
+    .nav-menu a:hover {
+        background: rgba(255, 255, 255, 0.1);
+    }
+    .nav-menu .mobile-search {
+        display: block;
+        width: 80%;
+        margin: 0 auto 10px;
+        padding: 10px;
+        border: 2px solid black;
+        border-radius: 12px;
+        font-size: 14px;
+    }
+    .page-container {
+        grid-template-columns: 1fr;
+        padding: 90px 15px 30px;
+    }
+    h1 {
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+    aside {
+        position: static;
+        margin-bottom: 25px;
+        padding: 25px 20px;
+    }
+    .catalog-grid {
+        grid-template-columns: repeat(2, 1fr); /* 🔑 Два столбика на мобильных */
+        gap: 12px;
+    }
+    .product-card {
+        padding: 10px;
+    }
+    .card-img {
+        height: 180px; /* Уменьшаем высоту для компактности */
+    }
+    .card-title { 
+        font-size: 14px; 
+        margin-bottom: 4px; 
+    }
+    .card-author { 
+        font-size: 12px; 
+        margin-bottom: 6px; 
+    }
+    .card-desc { 
+        font-size: 11px; 
+        padding: 4px; 
+        margin-bottom: 8px; 
+    }
+    .card-price { 
+        font-size: 15px; 
+        margin-bottom: 10px; 
+    }
+    .btn-add, .btn-download { 
+        font-size: 11px; 
+        padding: 6px 4px; 
+        border-radius: 8px; 
+    }
+    .book-links a { 
+        font-size: 12px; 
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        padding: 0 12px;
+    }
+    .logo {
+        font-size: 26px;
+    }
+    h1 {
+        font-size: 26px;
+    }
+    .page-container {
+        padding: 80px 12px 25px;
+    }
+    aside {
+        padding: 20px 15px;
+    }
+    aside h3 {
+        font-size: 20px;
+    }
+    aside a {
+        padding: 10px 12px;
+        font-size: 15px;
+    }
+    .catalog-grid {
+        gap: 20px;
+    }
+    .product-card {
+        padding: 15px;
+    }
+    .card-img {
+        height: 280px;
+    }
+    .card-title {
+        font-size: 19px;
+    }
+    .card-price {
+        font-size: 20px;
+    }
+    .btn-add,
+    .btn-download {
+        padding: 10px;
+        font-size: 14px;
+    }
+}

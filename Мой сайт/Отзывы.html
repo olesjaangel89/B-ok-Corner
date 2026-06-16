@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы — Book Corner</title>
+    <link rel = "stylesheet" href = "./style-отзывы.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <img src = "img/Логотип2.png" alt = "Логотип" width = "60px" height="40px">
+            <a href="./Главная сайта.html" class="logo">Book Corner</a>
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="./Главная сайта.html">Главная</a></li>
+                <li><a href="./О нас.html">О нас</a></li>
+                <li><a href="./Войти.html">Войти</a></li>
+            </ul>
+            <div class="desktop-nav">
+                <a href="./Главная сайта.html">Главная</a>
+                <a href="./О нас.html">О нас</a>
+                <a href="./Войти.html">Войти</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="reviews-wrapper">
+        <h1 class="page-title">Отзывы наших читателей</h1>
+        <p class="page-subtitle">Делитесь впечатлениями о прочитанных книгах. Ваше мнение помогает другим найти идеальный сюжет, а нам — улучшать сервис.</p>
+
+        <div class="reviews-grid">
+            <article class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Анна К.</span>
+                        <span class="review-date">12 мая 2026</span>
+                    </div>
+                    <div class="review-rating">★★★★★</div>
+                </div>
+                <span class="review-book">«Белые ночи» — Ф.М. Достоевский</span>
+                <p class="review-text">Невероятно атмосферное издание! Плотная бумага, аккуратный переплёт, шрифт приятно воспринимается глазом. Доставили за два дня. Спасибо за оперативность и качество!</p>
+                <div class="shop-reply">
+                    <strong>Ответ Book Corner:</strong>
+                    Спасибо за тёплые слова, Анна! Рады, что книга пришлась по душе. Ждём вас за новыми литературными открытиями!
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Дмитрий В.</span>
+                        <span class="review-date">08 мая 2026</span>
+                    </div>
+                    <div class="review-rating">★★★★☆</div>
+                </div>
+                <span class="review-book">«Гарри Поттер и философский камень»</span>
+                <p class="review-text">Покупал подарочное издание для племянницы. Иллюстрации шикарные, коробка прочная. Снимаю одну звезду только за то, что на сайте не было фото разворотов. В остальном — идеально.</p>
+                <div class="shop-reply">
+                    <strong>Ответ Book Corner:</strong>
+                    Дмитрий, спасибо за честный отзыв! Мы обязательно добавим больше фотографий разворотов для подарочных серий. Пусть книга приносит радость!
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Мария Л.</span>
+                        <span class="review-date">01 мая 2026</span>
+                    </div>
+                    <div class="review-rating">★★★★★</div>
+                </div>
+                <span class="review-book">«1984» — Джордж Оруэлл</span>
+                <p class="review-text">Электронная версия загрузилась моментально, верстка не слетает ни на телефоне, ни на планшете. Очень удобно, что можно менять размер шрифта. Буду заказывать ещё!</p>
+            </article>
+
+            <article class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Игорь С.</span>
+                        <span class="review-date">28 апреля 2026</span>
+                    </div>
+                    <div class="review-rating">★★★★★</div>
+                </div>
+                <span class="review-book">«Властелин колец» (Коллекционное издание)</span>
+                <p class="review-text">Это не просто книга, а произведение искусства. Карты на форзацах, золотое тиснение, идеальная полиграфия. Окупает свою стоимость сполна. Рекомендую всем фанатам Толкина.</p>
+                <div class="shop-reply">
+                    <strong>Ответ Book Corner:</strong>
+                    Игорь, мы полностью согласны! Коллекционные издания — наша гордость. Спасибо, что выбираете Book Corner.
+                </div>
+            </article>
+        </div>
+
+        <section class="form-section">
+    <h2 class="form-title">Оставить отзыв</h2>
+    <form id="reviewForm" action="https://formspree.io/f/mjglpejy" method="POST">
+        <div class="form-group">
+            <label for="reviewerName">Ваше имя</label>
+            <input type="text" id="reviewerName" name="name" placeholder="Как к вам обращаться?" required>
+        </div>
+
+        <div class="form-group">
+            <label for="reviewEmail">Email (не публикуется)</label>
+            <input type="email" id="reviewEmail" name="email" placeholder="для обратной связи" required>
+        </div>
+
+        <div class="form-group">
+            <label for="bookTitle">Книга</label>
+            <input type="text" id="bookTitle" name="book" placeholder="Название книги и автор">
+        </div>
+
+        <div class="form-group">
+            <label>Ваша оценка</label>
+            <div class="rating-selector" id="starRating">
+                <span class="rating-star" data-value="1">★</span>
+                <span class="rating-star" data-value="2">★</span>
+                <span class="rating-star" data-value="3">★</span>
+                <span class="rating-star" data-value="4">★</span>
+                <span class="rating-star" data-value="5">★</span>
+            </div>
+            <input type="hidden" id="selectedRating" name="rating" value="0" required>
+            <p class="rating-error" style="color: #721c24; font-size: 13px; margin-top: 5px; display: none;">Пожалуйста, поставьте оценку</p>
+        </div>
+
+        <div class="form-group">
+            <label for="reviewText">Ваш отзыв</label>
+            <textarea id="reviewText" name="message" placeholder="Расскажите о впечатлениях, качестве издания или сервисе..." rows="5" required></textarea>
+        </div>
+
+        <label class="checkbox-group">
+            <input type="checkbox" id="consent" name="consent" required>
+            <span>Я даю согласие на обработку персональных данных и публикацию отзыва</span>
+        </label>
+
+        <!-- Блок для сообщений -->
+        <div id="formMessage" class="form-message" role="alert" aria-live="polite"></div>
+
+        <button type="submit" class="submit-btn">Опубликовать отзыв</button>
+    </form>
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentYear"></span> Book Corner. Все права защищены.</p>
+    </footer>
+
+    <script src = "Java-отзывы.js"></script>
+</body>
+</html>

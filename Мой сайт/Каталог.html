@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров</title>
+    <link rel="stylesheet" href="./style-каталог.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <img src = "img/Логотип2.png" alt = "Логотип" width = "60px" height="40px">
+                <a href="./Главная сайта.html" class="logo">Book Corner</a>
+
+                <button class="burger" id="burgerBtn" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="search-item">
+                        <input type="text" class="mobile-search" placeholder="Поиск...">
+                    </li>
+                    <li><a href="./Главная сайта.html">Главная</a></li>
+                    <li><a href="./О нас.html">О нас</a></li>
+                    <li><a href="./Отзывы.html">Отзывы</a></li>
+                    <li class="cart-wrapper">
+                        <a href="#" class="cart-link" id="cartTriggerMobile">
+                            <span class="cart-icon">Корзина</span>
+                            <span class="cart-count" id="cartCountMobile">0</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="nav-right desktop-nav">
+                    <div class="search"><input type="text" placeholder="Поиск"></div>
+                    <a href="./Главная сайта.html">Главная</a>
+                    <a href="./О нас.html">О нас</a>
+                    <a href="./Отзывы.html">Отзывы</a>
+                    <button class="cart-trigger" id="cartTrigger" aria-label="Корзина">
+                        Корзина <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="page-container">
+        <h1>Каталог товаров</h1>
+
+        <aside>
+            <h3>Категории</h3>
+            <ul id="filters">
+                <li><a href="#" class="active" data-cat="all">Все книги</a></li>
+                <li><a href="#" data-cat="classic">Классика</a></li>
+                <li><a href="#" data-cat="fantasy">Фэнтези</a></li>
+                <li><a href="#" data-cat="detective">Детектив</a></li>
+                <li><a href="#" data-cat="children">Детские</a></li>
+            </ul>
+        </aside>
+
+        <main class="catalog-grid">
+            <article class="product-card" data-category="classic" data-id="1" data-title="Белые ночи" data-price="349" data-img="./css/img/Tovar1.png">
+                <img src="./img/Tovar1.png" alt="Обложка" class="card-img">
+                <div class="card-title">Белые ночи</div>
+                <div class="card-author">Ф.М. Достоевский</div>
+                <div class="card-desc">Твердый переплет, 128 стр.</div>
+                <div class="product-actions">
+                    <button class="btn btn-electronic" data-id="1" data-title="Белые ночи" data-price="149" data-version="electronic">
+                        Электронная версия книги 149 ₽</button>
+                    <button class="btn btn-printed" data-id="1" data-title="Белые ночи" data-price="349" data-version="printed">Печатная версия книги 349 ₽</button>
+                </div>
+                <div class="book-links"><a href="./Страница с книгой.html">Подробнее...</a></div>
+            </article>
+
+            <article class="product-card" data-category="fantasy" data-id="2" data-title="Гарри Поттер" data-img="./img/Tovar4.png">
+                <img src="./img/Tovar4.png" alt="Обложка" class="card-img">
+                <div class="card-title">Гарри Поттер</div>
+                <div class="card-author">Дж. К. Роулинг</div>
+                <div class="card-desc">Иллюстр. издание, 432 стр.</div>
+                <div class="product-actions">
+                    <button class="btn btn-electronic" data-id="2" data-title="Гарри Поттер" data-price="449" data-version="electronic">
+                        Электронная версия 449 ₽
+                    </button>
+                    <button class="btn btn-printed" data-id="2" data-title="Гарри Поттер" data-price="849" data-version="printed">
+                        Печатная версия 849 ₽
+                    </button>
+                </div>
+                <div class="book-links"><a href="#">Подробнее...</a></div>
+            </article>
+
+            <article class="product-card" data-category="detective" data-id="3" data-title="Десять негритят" data-img="./img/Tovar2.png">
+                <img src="./img/Tovar2.png" alt="Обложка" class="card-img">
+                <div class="card-title">Десять негритят</div>
+                <div class="card-author">Агата Кристи</div>
+                <div class="card-desc">Мягкий переплет, 256 стр.</div>
+                <div class="product-actions">
+                    <button class="btn btn-electronic" data-id="3" data-title="Десять негритят" data-price="199" data-version="electronic">
+                        Электронная версия 199 ₽
+                    </button>
+                    <button class="btn btn-printed" data-id="3" data-title="Десять негритят" data-price="399" data-version="printed">
+                        Печатная версия 399 ₽
+                    </button>
+                </div>
+                <div class="book-links"><a href="./Страница с книгой 2.html">Подробнее...</a></div>
+            </article>
+
+            <article class="product-card" data-category="classic" data-id="4" data-title="1984" data-img="./img/Tovar3.png">
+                <img src="./img/Tovar3.png" alt="Обложка" class="card-img">
+                <div class="card-title">1984</div>
+                <div class="card-author">Джордж Оруэлл</div>
+                <div class="card-desc">Коллекц. издание, 320 стр.</div>
+                <div class="product-actions">
+                    <button class="btn btn-electronic" data-id="4" data-title="1984" data-price="179" data-version="electronic">
+                        Электронная версия 179 ₽
+                    </button>
+                    <button class="btn btn-printed" data-id="4" data-title="1984" data-price="369" data-version="printed">
+                        Печатная версия 369 ₽
+                    </button>
+                </div>
+                <div class="book-links"><a href="./Страница с книгой 3.html">Подробнее...</a></div>
+            </article>
+
+            <article class="product-card" data-category="children" data-id="5" data-title="Маленький принц" data-img="./img/Tovar6.png">
+                <img src="./img/Tovar6.png" alt="Обложка" class="card-img">
+                <div class="card-title">Маленький принц</div>
+                <div class="card-author">А. де Сент-Экзюпери</div>
+                <div class="card-desc">С иллюстрациями, 96 стр.</div>
+                <div class="product-actions">
+                    <button class="btn btn-electronic" data-id="5" data-title="Маленький принц" data-price="290" data-version="electronic">
+                        Электронная версия 290 ₽
+                    </button>
+                    <button class="btn btn-printed" data-id="5" data-title="Маленький принц" data-price="550" data-version="printed">
+                        Печатная версия 550 ₽
+                    </button>
+                </div>
+                <div class="book-links"><a href="#">Подробнее...</a></div>
+            </article>
+
+            <article class="product-card" data-category="fantasy" data-id="6" data-title="Властелин колец" data-img="./img/Tovar5.png">
+                <img src="./img/Tovar5.png" alt="Обложка" class="card-img">
+                <div class="card-title">Властелин колец</div>
+                <div class="card-author">Дж. Р. Р. Толкин</div>
+                <div class="card-desc">Коробка, 3 книги, 1200 стр.</div>
+                <div class="product-actions">
+                    <button class="btn btn-electronic" data-id="6" data-title="Властелин колец" data-price="750" data-version="electronic">
+                        Электронная версия 750 ₽
+                    </button>
+                    <button class="btn btn-printed" data-id="6" data-title="Властелин колец" data-price="1200" data-version="printed">
+                        Печатная версия 1200 ₽
+                    </button>
+                </div>
+                <div class="book-links"><a href="#">Подробнее...</a></div>
+            </article>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <p>2026 Book Corner. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Ваша корзина</h2>
+                <button class="close-cart" id="cartCloseBtn">✕</button>
+            </div>
+            <div class="cart-items" id="cartItemsList">
+                <p style="text-align:center; color:white; margin-top:20px;">Корзина пуста</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">Итого: <span id="cartTotal">0</span> ₽</div>
+                <button class="checkout-btn" id="checkoutBtn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./Java-каталог.js"></script>
+</body>
+</html>

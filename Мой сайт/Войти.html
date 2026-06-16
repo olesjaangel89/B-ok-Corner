@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход</title>
+    <link rel="stylesheet" href="./style-войти.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <img src = "img/Логотип2.png" alt = "Логотип" width = "60px" height="40px">
+            <a href="./Главная сайта.html" class="logo">Book Corner</a>
+            
+            <button class="burger" id="burgerBtn" aria-label="Меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="./Главная сайта.html">Главная</a></li>
+                <li><a href="./О нас.html">О нас</a></li>
+                <li><a href="./Отзывы.html">Отзывы</a></li>
+            </ul>
+            
+            <div class="desktop-nav">
+                <a href="./Главная сайта.html">Главная</a>
+                <a href="./О нас.html">О нас</a>
+                <a href="./Отзывы.html">Отзывы</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="auth-wrapper">
+        <div class="auth-card">
+            <h1>Вход</h1>
+            <p class="subtitle">Войдите в аккаунт, чтобы получать персональные 
+                рекомендации и управлять заказами</p>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email или телефон</label>
+                    <input type="text" id="email" name="email" placeholder="example@mail.ru" required autocomplete="username">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" required autocomplete="current-password">
+                </div>
+                
+                <div class="form-options">
+                    <label class="remember">
+                        <input type="checkbox" name="remember"> Запомнить меня
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn-login">Войти</button>
+            </form>
+            
+            
+            <p class="register-link">
+                Нет аккаунта? <a href="./Регистрация.html">Зарегистрироваться</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span class="current-year"></span> Book Corner. Все права защищены.</p>
+    </footer>
+
+    <script src = "./Java-войти.js"></script>
+</body>
+</html>
